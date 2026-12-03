@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-scheme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#08090B" />
+    <meta name="description" content="Aura — make human potential visible. Calisthenics mastery, skill trees and coaching." />
+    <link rel="icon" href="/favicon.ico" sizes="32x32 48x48" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>Aura</title>
+    <script>
+      try {
+        var s = JSON.parse(localStorage.getItem('aura:v1') || '{}');
+        var t = s && s.state && s.state.settings && s.state.settings.theme;
+        if (t === 'light' || t === 'dark' || t === 'power' || t === 'power-light' || t === 'iron' || t === 'winter') {
+          document.documentElement.dataset.theme = t;
+          document.documentElement.dataset.scheme = t === 'light' || t === 'power-light' ? 'light' : 'dark';
+        }
+        var u = t === 'power' || t === 'power-light' ? 'power' : t === 'iron' ? 'iron' : t === 'winter' ? 'winter' : 'aura';
+        var c = s && s.state && s.state.settings && s.state.settings.tones && s.state.settings.tones[u];
+        if (typeof c === 'string' && /^[a-z]+$/.test(c) && location.pathname.indexOf('/assess/') !== 0) document.documentElement.dataset.tone = c;
+        if (s && s.state && s.state.settings && s.state.settings.size === 'large') document.documentElement.dataset.size = 'large';
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/assets/index-DdHAn653.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Br-WfSkg.css">
+    <link rel="modulepreload" crossorigin href="/assets/boot-BxGBjP6_.js">
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-XKyaHtl9.js">
+    <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-C3cWAN_r.js">
+    <link rel="modulepreload" crossorigin href="/assets/primitives-DBqzxAdG.js">
+    <link rel="modulepreload" crossorigin href="/assets/format-5sFAYiP_.js">
+    <link rel="modulepreload" crossorigin href="/assets/content-CepRX0aB.js">
+    <link rel="modulepreload" crossorigin href="/assets/revisions-DDv50lyf.js">
+    <link rel="modulepreload" crossorigin href="/assets/DemoSlot-BAy-HwS3.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-DdHAn653.js">
+    <link rel="modulepreload" crossorigin href="/assets/play-DADcc8B5.js">
+    <link rel="modulepreload" crossorigin href="/assets/styles-DrdfmBwJ.js">
+    <link rel="modulepreload" crossorigin href="/assets/Stage3D-CWyUwVzt.js">
+    <link rel="modulepreload" crossorigin href="/assets/MuscleMap-CE1vOyTE.js">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
